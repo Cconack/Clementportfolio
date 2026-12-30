@@ -59,7 +59,7 @@ const SelectedWork = () => {
     {
       number: "04",
       title: "Taxpadi",
-      link: "https://dwellar.com",
+      link: "https://web.taxpadi.com/",
       mediaType: "image",
       imageSrc:
         "https://res.cloudinary.com/do6zhtnvt/image/upload/v1767376445/mac_rzpb70.png",
